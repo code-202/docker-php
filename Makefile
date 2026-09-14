@@ -1,4 +1,4 @@
-VERSION=8.4.1
+VERSION=8.5
 
 build:
 	docker build -t code202/php:$(VERSION) php
@@ -8,3 +8,6 @@ build-console:
 
 build-fpm:
 	docker build -t code202/php-fpm:$(VERSION) fpm
+
+build-franken:
+	docker build -t code202/php-franken:$(VERSION) franken
